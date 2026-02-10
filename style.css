@@ -1,0 +1,39 @@
+.ds {
+    text-align: center;
+    color: white;
+    background-color: green;
+}
+
+.hg {
+    width: 200px;
+    height: 70px;
+    padding: 35px 0px;
+}
+
+.re {
+    color: white;
+}
+
+.hgf {
+    background-color: gainsboro;
+}
+
+.vb {
+    background-color: rgb(111, 175, 13);
+    color: white;
+    border: 0px solid rgb(111, 175, 13);
+    width: 150px;
+}
+
+.cxz {
+    border-radius: 20px;
+}
+
+.lk, th,td {
+    border: 1px solid gray;
+    border-collapse: collapse;
+    width: 50%;
+}
+.hjkl{
+    background-color: white;
+}
